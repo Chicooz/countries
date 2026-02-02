@@ -45,6 +45,24 @@ This repository contains lists of world countries in JSON, CSV and XML. Each lin
 The [data](https://github.com/mledoze/countries/tree/master/data) folder contains additional data such as the countries
 GeoJSON outlines and flags in SVG format.
 
+## Public APIs
+
+### Configuration
+
+The package can be configured using the following options:
+
+- **format**: Specify the data format (JSON, CSV, XML, YAML). Default is JSON.
+- **language**: Set the language for country names. Default is English.
+- **region**: Filter countries by region.
+
+### API Usage
+
+The package provides the following public APIs:
+
+- **getCountries**: Returns a list of countries in the specified format.
+- **getCountryByCode**: Fetches details of a country using its ISO code.
+- **getCountryByName**: Retrieves country information by its name.
+
 ##Examples
 #####JSON
 ```json
