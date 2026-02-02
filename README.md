@@ -5,6 +5,24 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/mledoze/countries.svg?style=flat)](https://packagist.org/packages/mledoze/countries)
 [![License](https://img.shields.io/packagist/l/mledoze/countries.svg?style=flat)](http://opendatacommons.org/licenses/odbl/1.0/)
 
+## Public APIs
+
+### Fetch Country Data
+- **Endpoint:** `/api/countries`
+- **Method:** GET
+- **Description:** Retrieves a list of all countries with their details in JSON format.
+
+### Fetch Country by Code
+- **Endpoint:** `/api/countries/{code}`
+- **Method:** GET
+- **Description:** Retrieves details of a specific country identified by its ISO 3166-1 alpha-2 code.
+
+## Configuration
+
+### Environment Variables
+- `API_BASE_URL`: Base URL for the API endpoints.
+- `PORT`: Port on which the server runs.
+
 ## Countries data
 This repository contains lists of world countries in JSON, CSV and XML. Each line contains the country:
 
