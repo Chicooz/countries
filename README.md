@@ -5,6 +5,57 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/mledoze/countries.svg?style=flat)](https://packagist.org/packages/mledoze/countries)
 [![License](https://img.shields.io/packagist/l/mledoze/countries.svg?style=flat)](http://opendatacommons.org/licenses/odbl/1.0/)
 
+## Public APIs
+This project provides several public APIs to access country data in various formats:
+
+- **JSON API**: Provides country data in JSON format.
+- **CSV API**: Provides country data in CSV format.
+- **XML API**: Provides country data in XML format.
+- **YAML API**: Provides country data in YAML format.
+
+Each API endpoint returns data with the following fields:
+- `name`
+  - `common` - common name in English
+  - `official` - official name in English
+  - `native` - list of all native names
+    - key: three-letter ISO 639-3 language code
+    - value: name object
+      + key: official - official name translation
+      + key: common - common name translation
+- country code top-level domain (`tld`)
+- code ISO 3166-1 alpha-2 (`cca2`)
+- code ISO 3166-1 numeric (`ccn3`)
+- code ISO 3166-1 alpha-3 (`cca3`)
+- code International Olympic Committee (`cioc`)
+- ISO 4217 currency code(s) (`currency`)
+- calling code(s) (`callingCode`)
+- capital city (`capital`)
+- alternative spellings (`altSpellings`)
+- region
+- subregion
+- list of official languages (`languages`)
+  - key: three-letter ISO 639-3 language code
+  - value: name of the language in English
+- list of name translations (`translations`)
+  - key: three-letter ISO 639-3 language code
+  - value: name object
+    + key: official - official name translation
+    + key: common - common name translation
+- latitude and longitude (`latlng`)
+- name of residents (`demonym`)
+- landlocked status (`landlocked`)
+- land borders (`borders`)
+- land area in km² (`area`)
+
+## Configuration
+The project uses the following configuration files:
+
+- **composer.json**: Manages PHP dependencies and autoloading.
+- **bower.json**: Manages front-end dependencies.
+- **.gitignore**: Specifies intentionally untracked files to ignore.
+
+To configure the project, ensure that all dependencies are installed using the package managers specified above.
+
 ## Countries data
 This repository contains lists of world countries in JSON, CSV and XML. Each line contains the country:
 
